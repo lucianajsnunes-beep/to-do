@@ -1,0 +1,220 @@
+/* ===========================
+   Reset e estilos base
+=========================== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #f4f4f4;
+  color: #333;
+  line-height: 1.5;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* ===========================
+   Cabeçalho
+=========================== */
+header {
+  background-color: #007bff;
+  color: #fff;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  font-size: 1.8em;
+}
+
+header .btn {
+  background-color: #dc3545;
+  color: #fff;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1em;
+}
+
+header .btn i {
+  margin-right: 5px;
+}
+
+/* ===========================
+   Container principal
+=========================== */
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  padding: 20px;
+}
+
+/* ===========================
+   Painéis
+=========================== */
+.panel {
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  padding: 20px;
+  margin: 10px;
+  width: 400px;
+}
+
+.panel h2 {
+  margin-bottom: 15px;
+}
+
+.panel h3 {
+  margin: 15px 0 10px;
+}
+
+/* ===========================
+   Formulário de tarefas
+=========================== */
+.task-form input,
+.task-form select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.task-form button {
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.task-form button:hover {
+  background-color: #0056b3;
+}
+
+/* ===========================
+   Lista de tarefas
+=========================== */
+.task-list {
+  list-style: none;
+}
+
+.task-item {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+.task-item.concluida .task-title {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.task-title {
+  font-weight: 500;
+}
+
+.task-actions button {
+  margin-left: 5px;
+  padding: 5px 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn-concluir {
+  background-color: #28a745;
+  color: #fff;
+}
+
+.btn-concluir:hover {
+  background-color: #218838;
+}
+
+.btn-remover {
+  background-color: #dc3545;
+  color: #fff;
+}
+
+.btn-remover:hover {
+  background-color: #c82333;
+}
+
+/* ===========================
+   Exportação de tarefas
+=========================== */
+#export-section {
+  margin-top: 15px;
+}
+
+#export-section button {
+  padding: 8px 12px;
+  margin-right: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: #17a2b8;
+  color: #fff;
+}
+
+#export-section button:hover {
+  background-color: #138496;
+}
+
+/* ===========================
+   API Output
+=========================== */
+.api-output {
+  margin-top: 15px;
+  padding: 10px;
+  background-color: #e9ecef;
+  border-radius: 5px;
+  font-style: italic;
+}
+
+/* ===========================
+   Seção Bem-vindo
+=========================== */
+#welcome-section {
+  text-align: center;
+}
+
+#welcome-section h2 {
+  margin-bottom: 10px;
+}
+
+#welcome-section p {
+  margin-bottom: 15px;
+}
+
+#welcome-section .btn {
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#welcome-section .btn:hover {
+  background-color: #0056b3;
+}
+
+/* ===========================
+   Utilitários
+=========================== */
+.hidden {
+  display: none !important;
+}

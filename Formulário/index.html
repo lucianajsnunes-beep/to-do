@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - Tarefas</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+</head>
+<body>
+  <header>
+    <h1>Dashboard de Tarefas</h1>
+    <button id="sair" class="btn btn-danger">
+      <i class="fa-solid fa-arrow-right-from-bracket"></i> Sair
+    </button>
+  </header>
+
+  <main class="container">
+
+    <!-- Seção Bem-vindo -->
+    <section id="welcome-section" class="panel panel-form">
+      <h2>Bem-vindo, <span id="user-name"></span>!</h2>
+      <p>Agora você pode começar a adicionar suas tarefas.</p>
+      <button id="start-btn" class="btn">Começar</button>
+    </section>
+
+    <!-- Formulário de tarefas -->
+    <section id="task-section" class="panel panel-form hidden">
+      <h2>Adicionar Tarefa</h2>
+      <form id="form-tarefa" class="task-form">
+        <input type="text" id="titulo-tarefa" placeholder="Título da tarefa" required>
+        <button type="submit">Adicionar</button>
+      </form>
+
+      <h3>Prioridade</h3>
+      <select id="priority">
+         <option value="baixa">Baixa</option>
+         <option value="media">Média</option>
+         <option value="alta">Alta</option>
+      </select> 
+
+      <div id="api-output" class="api-output"></div>
+      <div id="weather-output"></div>
+    </section>
+
+    <!-- Lista de tarefas -->
+    <section class="panel panel-list hidden" id="list-section">
+      <h2>Lista de Tarefas</h2>
+      <ul id="task-list" class="task-list"></ul>
+
+      <div id="export-section">
+        <button id="btn-exportar">Exportar Tarefas (TXT)</button>
+        <button id="btn-exportar-csv">Exportar Tarefas (CSV)</button>
+      </div> 
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

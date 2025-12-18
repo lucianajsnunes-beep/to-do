@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-pt">
+<head>
+  <meta charset="UTF-8">
+  <title>Sistema de Login</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <section class="auth-box" id="loginBox">
+    <h2>Login</h2>
+    <input id="loginUser" placeholder="Usuário">
+    <input id="loginpass" type="password" placeholder="Senha">
+    <button class="btn" onclick="login()">Entrar</button>
+    <p class="link" onclick="showRegister()">Não tem conta? Cadastre-se</p>
+  </section>
+
+  <section class="auth-box hidden" id="registerBox">
+    <h2>Cadastro</h2>
+    <input id="regUser" placeholder="Usuário">
+    <input id="regpass" type="password" placeholder="Senha">
+    <input id="regpass2" type="password" placeholder="Confirmar Senha">
+    <button class="btn" onclick="registrar()">Cadastrar</button>
+    <p class="link" onclick="showLogin()">Já tenho conta</p>
+  </section>
+
+  <script src="auth.js"></script>
+</body>
+</html>

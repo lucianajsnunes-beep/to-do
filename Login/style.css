@@ -1,0 +1,40 @@
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #f4f4f4;
+}
+
+.auth-box {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  width: 300px;
+  text-align: center;
+}
+
+.auth-box.hidden {
+  display: none;
+}
+
+.auth-box input {
+  width: 90%;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+.auth-box .btn {
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+.auth-box .link {
+  font-size: 0.9em;
+  color: #007bff;
+  cursor: pointer;
+  margin-top: 10px;
+  display: block;
+}
